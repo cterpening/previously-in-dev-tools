@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in Dev Tools</title>
+    <link>https://previously-in-dev-tools.mythicpenny7.chatgpt.site/</link>
+    <atom:link href="https://previously-in-dev-tools.mythicpenny7.chatgpt.site/feed.xml" rel="self" type="application/rss+xml" />
+    <description>A short, independent briefing on editors, coding assistants, languages, and build tools. Hear what changed, what’s ready to use, and what’s worth testing before you change your workflow. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <image>
+      <url>https://previously-in-dev-tools.mythicpenny7.chatgpt.site/artwork/show-cover.jpg</url>
+      <title>Previously in Dev Tools</title>
+      <link>https://previously-in-dev-tools.mythicpenny7.chatgpt.site/</link>
+    </image>
+    <itunes:author>Previously in Dev Tools</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Dev Tools</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://previously-in-dev-tools.mythicpenny7.chatgpt.site/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Debugger snapshots, Copilot tool calls, and TypeScript 7.1 RC</title>
+      <link>https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-12/</link>
+      <description>Debugger snapshots in VS Code, an opt-in Copilot preview for chaining tool calls, and what to test in the TypeScript 7.1 release candidate. December 1–12, 2026 coverage. AI-generated narration. Transcript and sources: https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-12/</description>
+      <guid isPermaLink="true">https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-12/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:31:35 +0000</pubDate>
+      <itunes:duration>00:01:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-dev-tools.mythicpenny7.chatgpt.site/audio/2026-12-12.mp3" length="1309616" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>What you staged, which session ran, and where plugins come from</title>
+      <link>https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-11/</link>
+      <description>December 9–11, 2026 coverage: Zed’s staged diff switch, OpenCode’s plugin source approval, and Copilot CLI session lists. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-11/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:04:24 +0000</pubDate>
+      <itunes:duration>00:01:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-dev-tools.mythicpenny7.chatgpt.site/audio/2026-12-11.mp3" length="438132" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Check your local coding session from another device</title>
+      <link>https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-07/</link>
+      <description>December 7, 2026 coverage: Watch a local Claude Code session from another device without assuming the workload moved to the cloud. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-07/</description>
+      <guid isPermaLink="true">https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-07/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:04:24 +0000</pubDate>
+      <itunes:duration>00:00:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-dev-tools.mythicpenny7.chatgpt.site/audio/2026-12-07.mp3" length="281854" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Put code review rules where they belong</title>
+      <link>https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-01/</link>
+      <description>December 1, 2026 coverage: Claude Code’s local review rules and a Copilot CLI setting that prevents child processes. Backfill published December 12, 2026 Eastern. AI-generated narration. Transcript and sources: https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-01/</description>
+      <guid isPermaLink="true">https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-01/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:04:24 +0000</pubDate>
+      <itunes:duration>00:01:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://previously-in-dev-tools.mythicpenny7.chatgpt.site/audio/2026-12-01.mp3" length="365933" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
