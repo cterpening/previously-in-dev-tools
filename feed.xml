@@ -21,6 +21,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>Gemini Helium arrives in GitHub Copilot</title>
+  <link>https://dev-tools.previouslyinpodcasts.com/episodes/2026-12-18/</link>
+  <description>&lt;p&gt;Gemini Helium starts rolling out in GitHub Copilot on eligible usage-based plans. Compare it on one small coding task before changing your defaults.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - https://dev-tools.previouslyinpodcasts.com/episodes/2026-12-18/&lt;/p&gt;&lt;p&gt;GitHub Changelog: Gemini Helium - https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://previously-in-dev-tools.mythicpenny7.chatgpt.site/episodes/2026-12-18/</guid>
+  <pubDate>Sat, 19 Dec 2026 11:41:59 +0000</pubDate>
+  <itunes:duration>00:01:16</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://previously-in-dev-tools.mythicpenny7.chatgpt.site/audio/2026-12-18.mp3" length="457962" type="audio/mpeg" />
+</item>
+<item>
       <title>Debugger snapshots, two Copilot previews, and TypeScript 7.1 RC</title>
       <link>https://dev-tools.previouslyinpodcasts.com/episodes/2026-12-12/</link>
       <description>&lt;p&gt;VS Code debug snapshots, two Copilot previews for chaining tools and routing decisions, and what to test in the TypeScript 7.1 release candidate. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://dev-tools.previouslyinpodcasts.com/episodes/2026-12-12/&quot;&gt;Read the episode notes&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Key sources: &lt;a href=&quot;https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/&quot;&gt;GitHub Copilot decision models&lt;/a&gt; · &lt;a href=&quot;https://code.visualstudio.com/updates/v1_150&quot;&gt;VS Code 1.150 release notes&lt;/a&gt; · &lt;a href=&quot;https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/&quot;&gt;TypeScript 7.1 release candidate&lt;/a&gt;&lt;/p&gt;</description>
